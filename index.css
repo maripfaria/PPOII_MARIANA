@@ -1,0 +1,332 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+
+}
+
+.header {
+    grid-area: header;
+
+    height: 70px;
+    background: #47a658;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 30px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, .1);
+}
+
+
+/* Grupo esquerdo: menu + título */
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* Botão do menu */
+
+.menu-button {
+    background: transparent;
+    border: none;
+
+    font-size: 24px;
+    color: white;
+
+    cursor: pointer;
+
+    padding: 5px;
+}
+
+.menu-button:hover {
+    opacity: 0.8;
+}
+
+
+/* Título */
+
+.header h1 {
+    color: white;
+    font-size: 24px;
+    font-weight: 550;
+}
+
+.header-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+.header-title h1 {
+    color: white;
+
+    font-size: 24px;
+}
+
+
+.menu-button {
+    background: transparent;
+
+    border: none;
+
+    color: white;
+
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+
+.tutoria-button {
+    padding: 10px 20px;
+
+    border-radius: 20px;
+
+    border: 1px solid white;
+
+    background: white;
+
+    color: #16a34a;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.tutoria-button:hover {
+    transform: translateY(-1px);
+}
+
+
+.tutoria-button.ativo {
+    color: #16a34a;
+}
+
+/* Botão Modo Tutoria */
+
+.tutoria-button {
+    background: white;
+
+    color: #47a658;
+
+    border: 1px solid #47a658;
+
+    padding: 8px 16px;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.tutoria-button:hover {
+    background: #47a658;
+    color: white;
+    border-color: white;
+}
+
+.sidebar{
+    grid-area: sidebar;
+
+    width:100%;
+    background:#fff;
+    border-right:1px solid #e5e7eb;
+    padding:20px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.historico-button{
+ background: white;
+
+    color: #47a658;
+
+    border: 1px solid #47a658;
+
+    padding: 8px 16px;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.new-chat{
+  background:#16a34a;
+  color:white;
+  border:none;
+  padding:14px;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.sidebar-section{
+  margin-top:24px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.sidebar-footer button{
+  background:#f9fafb;
+  border:1px solid #e5e7eb;
+  padding:12px;
+  border-radius:10px;
+  text-align:left;
+  cursor:pointer;
+}
+
+.chat-area{
+
+    grid-area:main;
+
+    background:#f4f6f8;
+
+    padding:30px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.message{
+    padding: 15px;
+    border-radius: 15px;
+    max-width: 60%;
+    word-wrap: break-word;
+}
+
+.bot{
+
+    background:white;
+
+}
+
+.user{
+
+    background:#16a34a;
+
+    color:rgb(255, 255, 255);
+
+    margin-left:auto;
+
+}
+
+.welcome {
+    width: 100%;
+    max-width: 750px;
+
+    margin: auto;
+
+    text-align: center;
+}
+
+
+.welcome h2 {
+    font-size: 30px;
+    color: #1f2937;
+
+    margin-bottom: 10px;
+}
+
+
+.welcome p {
+    color: #6b7280;
+
+    font-size: 16px;
+
+    margin-bottom: 6px;
+}
+
+.messages {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    width: 100%;
+}
+
+
+.chat-input{
+
+    grid-area: input;
+
+    background:rgb(245, 241, 241);
+
+    border-top:1px solid #e5e7eb;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px;
+
+}
+
+.chat-input input{
+
+    flex:1;
+
+    padding:14px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:12px;
+
+    outline:none;
+
+}
+
+.chat-input button{
+
+    background:#16a34a;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 24px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+}
+
+.seta-button{
+    font-size: smaller;
+}
+
